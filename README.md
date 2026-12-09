@@ -1,4 +1,4 @@
-# # Asistente de postulaciones laborales: agente base en n8n (Checkpoint 1)
+## Asistente de postulaciones laborales: agente base en n8n (Checkpoint 1)
 
 Primera versión de mi proyecto integrador del curso de AI Automation. Es un AI Agent en modo **Tools Agent** que registra mis postulaciones laborales en una Google Sheet, decide por sí mismo cuándo usar su herramienta y envía un reporte de lo que hizo por Gmail. Autora: Luisina Rodriguez.
 
