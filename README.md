@@ -114,7 +114,7 @@ Las pruebas 2 y 3 muestran que el agente activa la herramienta solo cuando corre
 
 ### Resultado en Google Sheets
 
-![Fila registrada en la hoja](capturas/05-hoja-postulaciones.PNG)
+![Fila registrada en la hoja](capturas_primera_entrega/capturas05-hoja-postulaciones.PNG)
 
 ### Reporte de observabilidad por Gmail
 
