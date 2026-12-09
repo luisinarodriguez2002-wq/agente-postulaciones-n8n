@@ -118,7 +118,7 @@ Las pruebas 2 y 3 muestran que el agente activa la herramienta solo cuando corre
 
 ### Reporte de observabilidad por Gmail
 
-![Correo recibido](capturas/06-correo-observabilidad.PNG)
+![Correo recibido](capturas_primera_entrega/capturas06-correo-observabilidad.PNG)
 
 ## Cómo reproducirlo
 
