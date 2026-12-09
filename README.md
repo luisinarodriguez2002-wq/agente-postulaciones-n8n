@@ -8,7 +8,7 @@ Primera versión de mi proyecto integrador del curso de AI Automation. Es un AI 
 agente-postulaciones-n8n/
 ├── README.md
 ├── checkpoint1_luisina_rodriguez.json    Workflow exportado desde n8n
-└── capturas/                             Canvas, ejecución, logs, hoja y correo
+└── capturas_primera_entrega               Canvas, ejecución, logs, hoja y correo
 ```
 
 ## Qué hace
