@@ -108,7 +108,7 @@ Las pruebas 2 y 3 muestran que el agente activa la herramienta solo cuando corre
 
 ![Ejecución en verde](capturas_primera_entrega/capturas02-ejecucion-verde.PNG)
 
-![Logs del agente con la herramienta usada](capturas/03-logs-agente.PNG)
+![Logs del agente con la herramienta usada](capturas_primera_entrega/capturas03-logs-agente.PNG)
 ![Logs del agente con la herramienta usada](capturas/04-logs-agente.PNG)
 
 
