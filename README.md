@@ -102,23 +102,23 @@ Las pruebas 2 y 3 muestran que el agente activa la herramienta solo cuando corre
 
 ### Workflow en n8n
 
-![Canvas completo del workflow](capturas/01-canvas-completo.png)
+![Canvas completo del workflow](capturas/01-canvas-completo.PNG)
 
 ### Ejecución de prueba exitosa
 
-![Ejecución en verde](capturas/02-ejecucion-verde.png)
+![Ejecución en verde](capturas/02-ejecucion-verde.PNG)
 
-![Logs del agente con la herramienta usada](capturas/03-logs-agente.png)
-![Logs del agente con la herramienta usada](capturas/04-logs-agente.png)
+![Logs del agente con la herramienta usada](capturas/03-logs-agente.PNG)
+![Logs del agente con la herramienta usada](capturas/04-logs-agente.PNG)
 
 
 ### Resultado en Google Sheets
 
-![Fila registrada en la hoja](capturas/05-hoja-postulaciones.png)
+![Fila registrada en la hoja](capturas/05-hoja-postulaciones.PNG)
 
 ### Reporte de observabilidad por Gmail
 
-![Correo recibido](capturas/06-correo-observabilidad.png)
+![Correo recibido](capturas/06-correo-observabilidad.PNG)
 
 ## Cómo reproducirlo
 
