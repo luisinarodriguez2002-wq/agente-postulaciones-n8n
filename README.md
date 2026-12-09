@@ -102,7 +102,7 @@ Las pruebas 2 y 3 muestran que el agente activa la herramienta solo cuando corre
 
 ### Workflow en n8n
 
-![Canvas completo del workflow](capturas01-canvas-completo.PNG)
+![Canvas completo del workflow](capturas01-canvas-completo.png)
 
 ### Ejecución de prueba exitosa
 
